@@ -1,0 +1,398 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{0773B3E7-B890-4B93-A8A9-2ED89D12F756}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>EnterCollegeEventManagementSystem</RootNamespace>
+    <AssemblyName>EnterCollegeEventManagementSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44375</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.2\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.Formatting">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Client.5.2.7\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Core.5.2.7\lib\net45\System.Web.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http.WebHost">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.WebHost.5.2.7\lib\net45\System.Web.Http.WebHost.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Admin\css\bootstrap.css" />
+    <Content Include="Admin\css\easy-responsive-tabs.css" />
+    <Content Include="Admin\css\flexslider.css" />
+    <Content Include="Admin\css\fontawesome-all.css" />
+    <Content Include="Admin\css\jquery-ui.css" />
+    <Content Include="Admin\css\simpleLightbox.css" />
+    <Content Include="Admin\css\style.css" />
+    <Content Include="Admin\images\ab1.jpg" />
+    <Content Include="Admin\images\ab2.jpg" />
+    <Content Include="Admin\images\ab3.jpg" />
+    <Content Include="Admin\images\ah.jpg" />
+    <Content Include="Admin\images\arr2.png" />
+    <Content Include="Admin\images\arrows.png" />
+    <Content Include="Admin\images\ban11.jpg" />
+    <Content Include="Admin\images\ban22.jpg" />
+    <Content Include="Admin\images\ban33.jpg" />
+    <Content Include="Admin\images\ban44.jpg" />
+    <Content Include="Admin\images\c-arrows.png" />
+    <Content Include="Admin\images\c1.jpg" />
+    <Content Include="Admin\images\c5.jpg" />
+    <Content Include="Admin\images\dott.png" />
+    <Content Include="Admin\images\f1.jpg" />
+    <Content Include="Admin\images\f2.jpg" />
+    <Content Include="Admin\images\fh1.jpg" />
+    <Content Include="Admin\images\fh2.jpg" />
+    <Content Include="Admin\images\fh3.jpg" />
+    <Content Include="Admin\images\fh4.jpg" />
+    <Content Include="Admin\images\g1.jpg" />
+    <Content Include="Admin\images\g2.jpg" />
+    <Content Include="Admin\images\g3.jpg" />
+    <Content Include="Admin\images\g4.jpg" />
+    <Content Include="Admin\images\g5.jpg" />
+    <Content Include="Admin\images\g6.jpg" />
+    <Content Include="Admin\images\g7.jpg" />
+    <Content Include="Admin\images\g8.jpg" />
+    <Content Include="Admin\images\g9.jpg" />
+    <Content Include="Admin\images\left11.png" />
+    <Content Include="Admin\images\n1.jpg" />
+    <Content Include="Admin\images\n2.jpg" />
+    <Content Include="Admin\images\n3.jpg" />
+    <Content Include="Admin\images\right11.png" />
+    <Content Include="Admin\images\s1.jpg" />
+    <Content Include="Admin\images\sb4.jpg" />
+    <Content Include="Admin\images\sh1.jpg" />
+    <Content Include="Admin\images\sh2.jpg" />
+    <Content Include="Admin\images\st2.jpg" />
+    <Content Include="Admin\images\t1.jpg" />
+    <Content Include="Admin\images\t2.jpg" />
+    <Content Include="Admin\images\t3.jpg" />
+    <Content Include="Admin\images\t4.jpg" />
+    <Content Include="Admin\images\test1.jpg" />
+    <Content Include="Admin\images\test2.jpg" />
+    <Content Include="Admin\images\test3.jpg" />
+    <Content Include="Admin\images\typo.jpg" />
+    <Content Include="Admin\js\bootstrap.js" />
+    <Content Include="Admin\js\easing.js" />
+    <Content Include="Admin\js\easy-responsive-tabs.js" />
+    <Content Include="Admin\js\jquery-2.1.4.min.js" />
+    <Content Include="Admin\js\jquery-ui.js" />
+    <Content Include="Admin\js\jquery.countup.js" />
+    <Content Include="Admin\js\jquery.flexslider.js" />
+    <Content Include="Admin\js\jquery.waypoints.min.js" />
+    <Content Include="Admin\js\move-top.js" />
+    <Content Include="Admin\js\responsiveslides.min.js" />
+    <Content Include="Admin\js\simpleLightbox.js" />
+    <Content Include="Admin\js\SmoothScroll.min.js" />
+    <Content Include="Admin\webfonts\fa-brands-400.svg" />
+    <Content Include="Admin\webfonts\fa-regular-400.svg" />
+    <Content Include="Admin\webfonts\fa-solid-900.svg" />
+    <Content Include="Admin\Home.aspx" />
+    <Content Include="App_Data\CollegeEventData.mdf" />
+    <Content Include="App_Data\CollegeEventData_log.ldf">
+      <DependentUpon>CollegeEventData.mdf</DependentUpon>
+    </Content>
+    <Content Include="College\css\bootstrap.css" />
+    <Content Include="College\css\easy-responsive-tabs.css" />
+    <Content Include="College\css\flexslider.css" />
+    <Content Include="College\css\fontawesome-all.css" />
+    <Content Include="College\css\jquery-ui.css" />
+    <Content Include="College\css\simpleLightbox.css" />
+    <Content Include="College\css\style.css" />
+    <Content Include="College\images\ab1.jpg" />
+    <Content Include="College\images\ab2.jpg" />
+    <Content Include="College\images\ab3.jpg" />
+    <Content Include="College\images\ah.jpg" />
+    <Content Include="College\images\arr2.png" />
+    <Content Include="College\images\arrows.png" />
+    <Content Include="College\images\ban11.jpg" />
+    <Content Include="College\images\ban22.jpg" />
+    <Content Include="College\images\ban33.jpg" />
+    <Content Include="College\images\ban44.jpg" />
+    <Content Include="College\images\c-arrows.png" />
+    <Content Include="College\images\c1.jpg" />
+    <Content Include="College\images\c5.jpg" />
+    <Content Include="College\images\dott.png" />
+    <Content Include="College\images\f1.jpg" />
+    <Content Include="College\images\f2.jpg" />
+    <Content Include="College\images\fh1.jpg" />
+    <Content Include="College\images\fh2.jpg" />
+    <Content Include="College\images\fh3.jpg" />
+    <Content Include="College\images\fh4.jpg" />
+    <Content Include="College\images\g1.jpg" />
+    <Content Include="College\images\g2.jpg" />
+    <Content Include="College\images\g3.jpg" />
+    <Content Include="College\images\g4.jpg" />
+    <Content Include="College\images\g5.jpg" />
+    <Content Include="College\images\g6.jpg" />
+    <Content Include="College\images\g7.jpg" />
+    <Content Include="College\images\g8.jpg" />
+    <Content Include="College\images\g9.jpg" />
+    <Content Include="College\images\left11.png" />
+    <Content Include="College\images\n1.jpg" />
+    <Content Include="College\images\n2.jpg" />
+    <Content Include="College\images\n3.jpg" />
+    <Content Include="College\images\right11.png" />
+    <Content Include="College\images\s1.jpg" />
+    <Content Include="College\images\sb4.jpg" />
+    <Content Include="College\images\sh1.jpg" />
+    <Content Include="College\images\sh2.jpg" />
+    <Content Include="College\images\st2.jpg" />
+    <Content Include="College\images\t1.jpg" />
+    <Content Include="College\images\t2.jpg" />
+    <Content Include="College\images\t3.jpg" />
+    <Content Include="College\images\t4.jpg" />
+    <Content Include="College\images\test1.jpg" />
+    <Content Include="College\images\test2.jpg" />
+    <Content Include="College\images\test3.jpg" />
+    <Content Include="College\images\typo.jpg" />
+    <Content Include="College\js\bootstrap.js" />
+    <Content Include="College\js\easing.js" />
+    <Content Include="College\js\easy-responsive-tabs.js" />
+    <Content Include="College\js\jquery-2.1.4.min.js" />
+    <Content Include="College\js\jquery-ui.js" />
+    <Content Include="College\js\jquery.countup.js" />
+    <Content Include="College\js\jquery.flexslider.js" />
+    <Content Include="College\js\jquery.waypoints.min.js" />
+    <Content Include="College\js\move-top.js" />
+    <Content Include="College\js\responsiveslides.min.js" />
+    <Content Include="College\js\simpleLightbox.js" />
+    <Content Include="College\js\SmoothScroll.min.js" />
+    <Content Include="College\webfonts\fa-brands-400.svg" />
+    <Content Include="College\webfonts\fa-regular-400.svg" />
+    <Content Include="College\webfonts\fa-solid-900.svg" />
+    <Content Include="College\Home.aspx" />
+    <Content Include="College\About.aspx" />
+    <Content Include="College\Services.aspx" />
+    <Content Include="College\Gallery.aspx" />
+    <Content Include="College\Contact.aspx" />
+    <Content Include="College\StudentRegister.aspx" />
+    <Content Include="College\EventRegister.aspx" />
+    <Content Include="College\Login.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\AdminMaster.Master.cs">
+      <DependentUpon>AdminMaster.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminMaster.Master.designer.cs">
+      <DependentUpon>AdminMaster.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="App_Start\WebApiConfig.cs" />
+    <Compile Include="College\ColllegeMaster.Master.cs">
+      <DependentUpon>ColllegeMaster.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="College\ColllegeMaster.Master.designer.cs">
+      <DependentUpon>ColllegeMaster.Master</DependentUpon>
+    </Compile>
+    <Compile Include="College\Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="College\Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="College\About.aspx.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="College\About.aspx.designer.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="College\Services.aspx.cs">
+      <DependentUpon>Services.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="College\Services.aspx.designer.cs">
+      <DependentUpon>Services.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="College\Gallery.aspx.cs">
+      <DependentUpon>Gallery.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="College\Gallery.aspx.designer.cs">
+      <DependentUpon>Gallery.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="College\Contact.aspx.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="College\Contact.aspx.designer.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="College\StudentRegister.aspx.cs">
+      <DependentUpon>StudentRegister.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="College\StudentRegister.aspx.designer.cs">
+      <DependentUpon>StudentRegister.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="College\EventRegister.aspx.cs">
+      <DependentUpon>EventRegister.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="College\EventRegister.aspx.designer.cs">
+      <DependentUpon>EventRegister.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="College\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="College\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="College\webfonts\fa-brands-400.eot" />
+    <Content Include="College\webfonts\fa-brands-400.ttf" />
+    <Content Include="College\webfonts\fa-brands-400.woff" />
+    <Content Include="College\webfonts\fa-brands-400.woff2" />
+    <Content Include="College\webfonts\fa-regular-400.eot" />
+    <Content Include="College\webfonts\fa-regular-400.ttf" />
+    <Content Include="College\webfonts\fa-regular-400.woff" />
+    <Content Include="College\webfonts\fa-regular-400.woff2" />
+    <Content Include="College\webfonts\fa-solid-900.eot" />
+    <Content Include="College\webfonts\fa-solid-900.ttf" />
+    <Content Include="College\webfonts\fa-solid-900.woff" />
+    <Content Include="College\webfonts\fa-solid-900.woff2" />
+    <Content Include="College\ColllegeMaster.Master" />
+    <Content Include="Admin\AdminMaster.Master" />
+    <Content Include="Admin\webfonts\fa-brands-400.eot" />
+    <Content Include="Admin\webfonts\fa-brands-400.ttf" />
+    <Content Include="Admin\webfonts\fa-brands-400.woff" />
+    <Content Include="Admin\webfonts\fa-brands-400.woff2" />
+    <Content Include="Admin\webfonts\fa-regular-400.eot" />
+    <Content Include="Admin\webfonts\fa-regular-400.ttf" />
+    <Content Include="Admin\webfonts\fa-regular-400.woff" />
+    <Content Include="Admin\webfonts\fa-regular-400.woff2" />
+    <Content Include="Admin\webfonts\fa-solid-900.eot" />
+    <Content Include="Admin\webfonts\fa-solid-900.ttf" />
+    <Content Include="Admin\webfonts\fa-solid-900.woff" />
+    <Content Include="Admin\webfonts\fa-solid-900.woff2" />
+    <None Include="packages.config" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+    <Folder Include="Models\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>60981</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44375/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
